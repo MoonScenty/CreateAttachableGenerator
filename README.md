@@ -2,6 +2,22 @@
 
 Create의 회전 동력으로 FE를 생성해 저장하고, Config에서 허용한 블록에만 공급하는 NeoForge 애드온입니다.
 
+## 요구 사항
+
+| 항목 | 버전 |
+| --- | --- |
+| Minecraft | 1.21.1 |
+| NeoForge | 21.1.219 이상 |
+| Create | 6.0.10 이상, 6.1.0 미만 |
+
+## 설치
+
+1. [Releases](https://github.com/MoonScenty/CreateAttachableGenerator/releases/latest)에서 jar 파일을 받습니다.
+2. NeoForge가 설치된 Minecraft의 `mods` 폴더에 [Create](https://modrinth.com/mod/create)와 함께 넣습니다. 멀티플레이에서는 서버와 클라이언트 모두에 필요합니다.
+3. [설정](#설정)의 `allowedBlocks`에 FE를 공급할 블록을 등록합니다.
+
+변경 내용은 [CHANGELOG](CHANGELOG.md)에서 볼 수 있습니다.
+
 ## 부착형 발전기
 
 - **1블록 발전기**: 블록 하나로 동작합니다. 앞면을 대상 블록에 붙이고, 뒷면으로 Create 회전 동력을 받습니다.
@@ -41,14 +57,6 @@ allowedBlocks = ["examplemod:machine", "#examplemod:machines"]
 
 등록한 블록은 FE를 받을 수 있는 블록(NeoForge 에너지 기능 지원)이어야 합니다.
 
-## 요구 사항
-
-| 항목 | 버전 |
-| --- | --- |
-| Minecraft | 1.21.1 |
-| NeoForge | 21.1.219 이상 |
-| Create | 6.0.10 이상, 6.1.0 미만 |
-
 ## 개발 환경
 
 JDK 21을 사용합니다. Windows에서는 `./gradlew` 대신 `.\gradlew.bat`을 사용하세요.
@@ -59,6 +67,10 @@ JDK 21을 사용합니다. Windows에서는 `./gradlew` 대신 `.\gradlew.bat`�
 ./gradlew runClient          # 개발용 클라이언트 실행
 ./gradlew runServer          # 개발용 서버 실행
 ```
+
+### 릴리즈
+
+`gradle.properties`의 `mod_version`과 `CHANGELOG.md`를 갱신해 커밋한 뒤, 같은 버전의 태그(예: `v0.1.0`)를 푸시하면 GitHub Actions가 빌드와 게임 테스트를 거쳐 릴리즈를 만듭니다.
 
 ## 라이선스
 
