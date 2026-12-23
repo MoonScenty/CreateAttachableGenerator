@@ -16,8 +16,6 @@ Create의 회전 동력으로 FE를 생성해 저장하고, Config에서 허용�
 2. NeoForge가 설치된 Minecraft의 `mods` 폴더에 [Create](https://modrinth.com/mod/create)와 함께 넣습니다. 멀티플레이에서는 서버와 클라이언트 모두에 필요합니다.
 3. [설정](#설정)의 `allowedBlocks`에 FE를 공급할 블록을 등록합니다.
 
-변경 내용은 [CHANGELOG](CHANGELOG.md)에서 볼 수 있습니다.
-
 ## 부착형 발전기
 
 - **1블록 발전기**: 블록 하나로 동작합니다. 앞면을 대상 블록에 붙이고, 뒷면으로 Create 회전 동력을 받습니다.
@@ -70,7 +68,12 @@ JDK 21을 사용합니다. Windows에서는 `./gradlew` 대신 `.\gradlew.bat`�
 
 ### 릴리즈
 
-`gradle.properties`의 `mod_version`과 `CHANGELOG.md`를 갱신해 커밋한 뒤, 같은 버전의 태그(예: `v0.1.0`)를 푸시하면 GitHub Actions가 빌드와 게임 테스트를 거쳐 릴리즈를 만듭니다.
+`gradle.properties`의 `mod_version`을 갱신해 커밋한 뒤, 변경 내용을 메시지로 적은 같은 버전의 태그를 푸시합니다. GitHub Actions가 빌드와 게임 테스트를 거쳐 릴리즈를 만들고, 태그 메시지를 릴리즈 설명으로 사용합니다.
+
+```bash
+git tag -a v0.2.0 -m "변경 내용"
+git push origin v0.2.0
+```
 
 ## 라이선스
 
