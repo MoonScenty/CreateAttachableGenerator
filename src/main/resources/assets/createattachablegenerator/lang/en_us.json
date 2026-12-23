@@ -1,1 +1,17 @@
-{}
+{
+  "block.createattachablegenerator.attachable_generator": "Attachable Generator",
+  "createattachablegenerator.gui.goggles.title": "Generator Stats:",
+  "createattachablegenerator.gui.goggles.stored": "Stored Energy:",
+  "createattachablegenerator.gui.goggles.generation": "Generation:",
+  "createattachablegenerator.configuration.title": "Create: Attachable Generator Config",
+  "createattachablegenerator.configuration.section.createattachablegenerator.server.toml": "Create: Attachable Generator Config",
+  "createattachablegenerator.configuration.section.createattachablegenerator.server.toml.title": "Create: Attachable Generator Config",
+  "createattachablegenerator.configuration.allowedBlocks": "Allowed Blocks",
+  "createattachablegenerator.configuration.allowedBlocks.tooltip": "Blocks the generator may supply with FE. Use a block id (modid:block) or a block tag (#modid:tag).",
+  "createattachablegenerator.configuration.capacity": "Capacity",
+  "createattachablegenerator.configuration.capacity.tooltip": "How much FE the generator can store.",
+  "createattachablegenerator.configuration.fePerTickPerRpm": "FE per Tick per RPM",
+  "createattachablegenerator.configuration.fePerTickPerRpm.tooltip": "FE generated each tick for every RPM of rotation speed.",
+  "createattachablegenerator.configuration.stressImpact": "Stress Impact",
+  "createattachablegenerator.configuration.stressImpact.tooltip": "Stress impact in SU for every RPM of rotation speed."
+}

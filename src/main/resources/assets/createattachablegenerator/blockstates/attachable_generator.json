@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "createattachablegenerator:block/attachable_generator"
+    },
+    "facing=south": {
+      "model": "createattachablegenerator:block/attachable_generator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "createattachablegenerator:block/attachable_generator",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "createattachablegenerator:block/attachable_generator",
+      "y": 90
+    },
+    "facing=up": {
+      "model": "createattachablegenerator:block/attachable_generator",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "createattachablegenerator:block/attachable_generator",
+      "x": 90
+    }
+  }
+}

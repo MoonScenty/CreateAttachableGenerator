@@ -1,1 +1,17 @@
-{}
+{
+  "block.createattachablegenerator.attachable_generator": "부착형 발전기",
+  "createattachablegenerator.gui.goggles.title": "발전기 정보:",
+  "createattachablegenerator.gui.goggles.stored": "저장된 에너지:",
+  "createattachablegenerator.gui.goggles.generation": "발전량:",
+  "createattachablegenerator.configuration.title": "Create: Attachable Generator 설정",
+  "createattachablegenerator.configuration.section.createattachablegenerator.server.toml": "Create: Attachable Generator 설정",
+  "createattachablegenerator.configuration.section.createattachablegenerator.server.toml.title": "Create: Attachable Generator 설정",
+  "createattachablegenerator.configuration.allowedBlocks": "허용 블록",
+  "createattachablegenerator.configuration.allowedBlocks.tooltip": "발전기가 FE를 공급할 수 있는 블록입니다. 블록 ID(modid:block) 또는 블록 태그(#modid:tag)를 입력하세요.",
+  "createattachablegenerator.configuration.capacity": "저장 용량",
+  "createattachablegenerator.configuration.capacity.tooltip": "발전기가 저장할 수 있는 FE 양입니다.",
+  "createattachablegenerator.configuration.fePerTickPerRpm": "RPM당 틱당 FE",
+  "createattachablegenerator.configuration.fePerTickPerRpm.tooltip": "회전 속도 1 RPM마다 매 틱 생성하는 FE 양입니다.",
+  "createattachablegenerator.configuration.stressImpact": "피로도 부하",
+  "createattachablegenerator.configuration.stressImpact.tooltip": "회전 속도 1 RPM마다 발생하는 피로도 부하(SU)입니다."
+}
